@@ -171,7 +171,7 @@ I build **microservices** — TypeScript across the services, Python where retri
 
 **Features** — background geofence narration, a four-step audio fallback, offline packs, QR stickers, tours, consent-gated analytics, **Stripe** owner plans.
 
-**Quality & delivery** — 2,300+ unit and 690+ integration tests, 760 Playwright baselines, Maestro on device, a k6 load test; CI with dependency and secret scans; **66 ADRs**.
+**Quality & delivery** — 3,700+ unit and 750+ integration tests with a 90% line and branch floor per package; **StrykerJS mutation testing** across 14 packages, floors only ratcheting up; 790 Playwright baselines, Maestro on device, a k6 load test; CI with dependency and secret scans; **69 ADRs**.
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
