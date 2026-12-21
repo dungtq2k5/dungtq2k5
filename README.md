@@ -120,7 +120,7 @@ I build **microservices** — TypeScript across the services, Python where retri
 
 ### SynapseDesk — Enterprise AI Helpdesk
 
-#### Jul 2026 – Present &nbsp;·&nbsp; Personal&Course project &nbsp;·&nbsp; [*Live*](https://synapsedeskapp.com)
+#### Jul 2026 – Dec 2026 (v2.0.0) &nbsp;·&nbsp; Personal&Course project &nbsp;·&nbsp; [*Live*](https://synapsedeskapp.com)
 
 **Description.** Multi-tenant AI helpdesk on the web and Android: AI answers from a company's own documents with citations, and hands off to a human agent when it can't.
 
@@ -162,7 +162,7 @@ I build **microservices** — TypeScript across the services, Python where retri
 
 ### Wayfare — Multilingual Audio Travel Companion
 
-#### Sep 2026 – Present &nbsp;·&nbsp; Course project
+#### Sep 2026 – Dec 2026 &nbsp;·&nbsp; Course project
 
 **Description.** GPS-triggered audio guide for Vietnam: walk past a temple or food stall and the app tells its story in your language, offline.
 
@@ -198,7 +198,7 @@ I build **microservices** — TypeScript across the services, Python where retri
 
 ### BrewLite — Cashless Café Ordering
 
-#### Sep 2026 – Present &nbsp;·&nbsp; Course project
+#### Sep 2026 – Dec 2026 &nbsp;·&nbsp; Course project
 
 **Description.** Order ahead and pay without cash at a coffee shop, then collect at the counter when your number is called — an installable **PWA** in English and Vietnamese.
 
