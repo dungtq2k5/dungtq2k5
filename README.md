@@ -122,20 +122,21 @@ I build **microservices** — TypeScript across the services, Python where retri
 
 #### Jul 2026 – Present &nbsp;·&nbsp; Personal&Course project &nbsp;·&nbsp; [*Live*](https://synapsedeskapp.com)
 
-**Description.** Multi-tenant AI helpdesk: AI answers from a company's own documents with citations, and hands off to a human agent when it can't.
+**Description.** Multi-tenant AI helpdesk on the web and Android: AI answers from a company's own documents with citations, and hands off to a human agent when it can't.
 
 **Architecture & tech**
 
-- 7 services over **gRPC**: a **Spring Boot** gateway (ported from NestJS, held to parity by a 2,500-row contract suite), 5 **NestJS** services and a **Python** RAG service; a database per service.
-- **NATS JetStream** events, **Redis** cache and queues, hybrid search in **Qdrant** with reranking, **Gemini** for answers; **Next.js** client.
+- 7 services over **gRPC**: a **NestJS** gateway, 5 **NestJS** services and a **Python** RAG service; a database per service. The gateway was also ported to **Spring Boot**, held to parity at 1.0 by the contract suite.
+- **NATS JetStream** events, **Redis** cache and queues, hybrid search in **Qdrant** with reranking; **Gemini** for answers, or local models through **Ollama**; a **Next.js** client and an **Expo** Android app sharing one client-logic package.
 
-**Features** — cited AI chat, email-to-ticket, agent workspace with an AI co-pilot, knowledge-base quality flags, RBAC + 2FA, analytics, **Stripe** plans with metered AI usage.
+**Features** — cited AI chat, email-to-ticket, agent workspace with an AI co-pilot, push notifications, knowledge-base quality flags, RBAC + 2FA, analytics, **Stripe** plans with metered AI usage.
 
-**Quality & delivery** — tests in TS, Java and Python plus 640+ Playwright rows; CI on GitHub Actions with a SonarCloud gate; **52 ADRs**; self-hosted live demo via Docker and Cloudflare Tunnel.
+**Quality & delivery** — 6,000+ unit tests in TS and 900+ in Python, 1,100+ gateway e2e tests and a 2,900-row API contract suite; **StrykerJS and mutmut mutation testing** with per-package floors; 660+ Playwright rows, Maestro on Android; CI on GitHub Actions with a SonarCloud gate; **54 ADRs**; self-hosted live demo via Docker and Cloudflare Tunnel.
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
 ![gRPC](https://img.shields.io/badge/gRPC-244c5a?style=flat-square&logo=google&logoColor=white)
@@ -144,15 +145,16 @@ I build **microservices** — TypeScript across the services, Python where retri
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![NATS](https://img.shields.io/badge/NATS%20JetStream-27AAE1?style=flat-square&logo=natsdotio&logoColor=white)
 ![Qdrant](https://img.shields.io/badge/Qdrant-1F2937?style=flat-square&logo=databricks&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 
 <div align="right">
 
-| <a href="https://github.com/dungtq2k5/synapse-desk/tree/main-java"><img src="assets/qr/synapse-desk.svg" width="130" alt="Repository QR" /></a> | <a href="https://synapsedeskapp.com"><img src="assets/qr/synapse-desk-demo.svg" width="130" alt="Live demo QR" /></a> |
+| <a href="https://github.com/dungtq2k5/synapse-desk"><img src="assets/qr/synapse-desk.svg" width="130" alt="Repository QR" /></a> | <a href="https://synapsedeskapp.com"><img src="assets/qr/synapse-desk-demo.svg" width="130" alt="Live demo QR" /></a> |
 | :---: | :---: |
-| [*Repo*](https://github.com/dungtq2k5/synapse-desk/tree/main-java) | [*Live demo*](https://synapsedeskapp.com) |
+| [*Repo*](https://github.com/dungtq2k5/synapse-desk) | [*Live demo*](https://synapsedeskapp.com) |
 
 </div>
 

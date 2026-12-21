@@ -16,7 +16,7 @@ mkdir -p assets/qr assets/qr/png
 targets=$(cat <<'EOF'
 brewlite https://github.com/dungtq2k5/brewlite
 wayfare https://github.com/dungtq2k5/wayfare
-synapse-desk https://github.com/dungtq2k5/synapse-desk/tree/main-java
+synapse-desk https://github.com/dungtq2k5/synapse-desk
 synapse-desk-demo https://synapsedeskapp.com
 smartdoc-ai https://github.com/dungtq2k5/smartdoc-ai
 smartwatch-e-commerce https://github.com/dungtq2k5/smartwatch-e-commerce
